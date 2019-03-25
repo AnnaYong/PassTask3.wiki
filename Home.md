@@ -7,7 +7,7 @@ First of all, every players own 2 cards before they uncover their cards.
 The players started to reveal their cards in turn.
 ![](https://palapoker.com/wp-content/uploads/2016/04/texas-holdem-page-table_new-1.jpg)
 
-A is the largest number among all the cards. Those who match their cards the most with the cards of the center become winner. 
+A is the largest number among all the cards. Those who match their cards the most with the cards that located at the center become winner. 
 ![](https://d2yal1mtmg1ts6.cloudfront.net/Coxx61sG2XmBuNHITrgw4gNdWxqei6wTqLJSelHpont0qoXqh-CP_VChxoKo5h0WdAc=h350-r)
 
 Assets:
