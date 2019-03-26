@@ -12,7 +12,7 @@ A is the largest number among all the cards. Those who match their cards the mos
 
 ![](images.githubusercontent.com/48430831/55001781-4f33bb80-5010-11e9-9e43-27bd9e620110.png)
 
-![](https://user-images.githubusercontent.com/48430831/55001810-5bb81400-5010-11e9-9128-ce27e81681b3.png)
+https://user-images.githubusercontent.com/48430831/55001882-830ee100-5010-11e9-80f9-9bbe3e0cb092.png
 
 Assets:
 -Images and sounds
