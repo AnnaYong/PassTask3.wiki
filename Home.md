@@ -12,7 +12,7 @@ The players started to reveal their cards in turn.
 A is the largest number among all the cards. Those who match their cards the most with the cards that located at the center become winner. 
 ![](https://d2yal1mtmg1ts6.cloudfront.net/Coxx61sG2XmBuNHITrgw4gNdWxqei6wTqLJSelHpont0qoXqh-CP_VChxoKo5h0WdAc=h350-r)
 
-![](https://user-images.githubusercontent.com/48430831/55001882-830ee100-5010-11e9-80f9-9bbe3e0cb092.png)
+![](https://user-images.githubusercontent.com/48430831/55002062-e39e1e00-5010-11e9-80ba-5b9f5996411c.png)
 
 Assets:
 -Images and sounds
