@@ -12,7 +12,7 @@ Game screen and flows
 First of all, every players own 2 cards before they uncover their cards with 5 cards on the table.
 ![](https://i.ytimg.com/vi/D2aJPb_1Hlw/maxresdefault.jpg)
 
-The players started to reveal their cards in turn.
+The players will then reveal their cards after all 5 cards on the table are revealed.
 ![](https://i.ytimg.com/vi/Dyk4Z46M_4s/maxresdefault.jpg)
 
 There are two circumstances to win the game. First, own the largest card number such as A as A is the largest number among all the cards. Those who possess greatest card numbers win the game.
