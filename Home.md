@@ -20,7 +20,9 @@ There are two circumstances to win the game. First, own the largest card number 
 While another situation is matching with the most number of cards on the table.
 ![](https://lh3.googleusercontent.com/h_dh42T7Fv9jigt2R2U8Ywh2_oEvqYQPphqKlzncHc18Kg6MaUotSycw7r3R3IQYJjAk=w412-h220-rw)
 
-User Interface![](https://user-images.githubusercontent.com/48542021/55053539-75506e80-5097-11e9-8067-39ded6265350.jpg)
+User Interface
+![](https://user-images.githubusercontent.com/48542021/55053583-a2048600-5097-11e9-9d0f-841f681d6f72.PNG)
+![](https://user-images.githubusercontent.com/48542021/55053539-75506e80-5097-11e9-8067-39ded6265350.jpg)
 Assets:
 -Images and sounds
 -Cards
