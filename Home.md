@@ -1,4 +1,4 @@
-![](Three cards of the same rank)Welcome to the PassTask3 wiki!
+Welcome to the PassTask3 wiki!
 
 Team and Title Details
 
