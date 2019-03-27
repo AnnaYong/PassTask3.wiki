@@ -40,6 +40,7 @@ Game Screen
 ![](https://user-images.githubusercontent.com/48542021/55053700-f90a5b00-5097-11e9-920b-2a19f3b32ce2.PNG)
 
 Settings Screen
+
 Settings Screen allow players to customize the game display and the sound.
 
 
