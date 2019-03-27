@@ -1,6 +1,7 @@
 Welcome to the PassTask3 wiki!
 
 Overview of the Gameplay
+
 Poker is a game played with cards and chips (money). It played from a standard pack of 52 cards. The cards are ranked (from high to low) Ace, King, Queen, Jack, 10, 9, 8, 7, 6, 5, 4, 3, 2. There are many kinds and different rules for each specific version. It's no difficult to learn, but much harder to master because of all its possible variations and version.
 
 
@@ -25,17 +26,20 @@ User Interface
 ![](https://user-images.githubusercontent.com/48542021/55053583-a2048600-5097-11e9-9d0f-841f681d6f72.PNG)
 
 Intro Screen
+
 Appears when user open an app on their mobile device. There will be no interaction made by the user with this screen.
 
 ![](https://user-images.githubusercontent.com/48542021/55053636-c6f8f900-5097-11e9-81ef-cb263f04f263.PNG)
 
 Main Menu Screen
+
 The player selects a poker room and then joins a table of his choice.
 
 ![](https://user-images.githubusercontent.com/48542021/55053539-75506e80-5097-11e9-8067-39ded6265350.jpg)
 
 Game Screen
- After choosing a table, a player is presented with a bird's eye view of a poker table, often surrounded by player. The gameplay is fundamentally spatial with the players taking turns in clockwise circle. All players are represented by their chosen avatars. Avatar-based interfaces not only make it easier to see that someone is present; they also have the potential to make it easier to see who that someone is. All players start by owning two cards. Players need to match their cards the most within the dealer’s card which located in the centre. Besides, to indicate the player's turn, the player's name and player’s avatar would be highlighted with a circle.
+
+After choosing a table, a player is presented with a bird's eye view of a poker table, often surrounded by player. The gameplay is fundamentally spatial with the players taking turns in clockwise circle. All players are represented by their chosen avatars. Avatar-based interfaces not only make it easier to see that someone is present; they also have the potential to make it easier to see who that someone is. All players start by owning two cards. Players need to match their cards the most within the dealer’s card which located in the centre. Besides, to indicate the player's turn, the player's name and player’s avatar would be highlighted with a circle.
 
 ![](https://user-images.githubusercontent.com/48542021/55053700-f90a5b00-5097-11e9-920b-2a19f3b32ce2.PNG)
 
