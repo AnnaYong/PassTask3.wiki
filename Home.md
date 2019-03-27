@@ -56,9 +56,11 @@ Settings Screen allow players to customize the game display and the sound.
 
 
 Gameplay
+
 High Card
 
 ![HighCard](https://user-images.githubusercontent.com/48546959/55081905-aeaacd80-50db-11e9-80bf-51d1cd117b86.png)
+
 Pair
 
 ![Pair](https://user-images.githubusercontent.com/48546959/55081979-cc783280-50db-11e9-806f-01e85d929be3.png)
