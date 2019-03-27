@@ -21,8 +21,28 @@ While another situation is matching with the most number of cards on the table.
 ![](https://lh3.googleusercontent.com/h_dh42T7Fv9jigt2R2U8Ywh2_oEvqYQPphqKlzncHc18Kg6MaUotSycw7r3R3IQYJjAk=w412-h220-rw)
 
 User Interface
+
 ![](https://user-images.githubusercontent.com/48542021/55053583-a2048600-5097-11e9-9d0f-841f681d6f72.PNG)
+
+Intro Screen
+Appears when user open an app on their mobile device. There will be no interaction made by the user with this screen.
+
+![](https://user-images.githubusercontent.com/48542021/55053636-c6f8f900-5097-11e9-81ef-cb263f04f263.PNG)
+
+Main Menu Screen
+The player selects a poker room and then joins a table of his choice.
+
 ![](https://user-images.githubusercontent.com/48542021/55053539-75506e80-5097-11e9-8067-39ded6265350.jpg)
+
+Game Screen
+ After choosing a table, a player is presented with a bird's eye view of a poker table, often surrounded by player. The gameplay is fundamentally spatial with the players taking turns in clockwise circle. All players are represented by their chosen avatars. Avatar-based interfaces not only make it easier to see that someone is present; they also have the potential to make it easier to see who that someone is. All players start by owning two cards. Players need to match their cards the most within the dealer’s card which located in the centre. Besides, to indicate the player's turn, the player's name and player’s avatar would be highlighted with a circle.
+
+![](https://user-images.githubusercontent.com/48542021/55053700-f90a5b00-5097-11e9-920b-2a19f3b32ce2.PNG)
+
+Settings Screen
+Settings Screen allow players to customize the game display and the sound.
+
+
 Assets:
 -Images and sounds
 -Cards
