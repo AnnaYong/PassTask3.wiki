@@ -56,7 +56,25 @@ Settings Screen allow players to customize the game display and the sound.
 
 
 Gameplay
+High Card
+
+![HighCard](https://user-images.githubusercontent.com/48546959/55081905-aeaacd80-50db-11e9-80bf-51d1cd117b86.png)
+Pair
+
 ![Pair](https://user-images.githubusercontent.com/48546959/55081979-cc783280-50db-11e9-806f-01e85d929be3.png)
+
+Two Pair
+
+![Two Pair](https://user-images.githubusercontent.com/48546959/55081686-478d1900-50db-11e9-8a7e-eab7dfc83d3f.png)
+
+Three of a Kind
+
+![Three of a Kind](https://user-images.githubusercontent.com/48546959/55081782-71464000-50db-11e9-8570-b1257fdbc490.png)
+
+Four of a Kind
+
+![Four of a Kind](https://user-images.githubusercontent.com/48546959/55081848-89b65a80-50db-11e9-9916-7ca89814e180.png)
+
 
 Assets:
 -Images and sounds
