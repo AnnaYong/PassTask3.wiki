@@ -1,6 +1,7 @@
 Welcome to the PassTask3 wiki!
 
 Game screen and flows
+
 ![](https://user-images.githubusercontent.com/48430831/55001957-ad609e80-5010-11e9-9401-dafb81c76ef0.png)
 
 First of all, every players own 2 cards before they uncover their cards with 5 cards on the table.
