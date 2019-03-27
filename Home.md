@@ -1,5 +1,14 @@
 Welcome to the PassTask3 wiki!
 
+Team and Title Details
+Team members
+1. Nicole Wong
+2. Xavier Yong
+3. Bryan Hon
+
+Title of the Game
+-Poker King
+
 Overview of the Gameplay
 
 Poker is a game played with cards and chips (money). It played from a standard pack of 52 cards. The cards are ranked (from high to low) Ace, King, Queen, Jack, 10, 9, 8, 7, 6, 5, 4, 3, 2. There are many kinds and different rules for each specific version. It's no difficult to learn, but much harder to master because of all its possible variations and version.
