@@ -55,7 +55,8 @@ Settings Screen allow players to customize the game display and the sound.
 ![](https://user-images.githubusercontent.com/48542021/55053700-f90a5b00-5097-11e9-920b-2a19f3b32ce2.PNG)
 
 
-
+Gameplay
+![Pair](https://user-images.githubusercontent.com/48546959/55081979-cc783280-50db-11e9-806f-01e85d929be3.png)
 
 Assets:
 -Images and sounds
